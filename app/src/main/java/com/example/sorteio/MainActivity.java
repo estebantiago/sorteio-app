@@ -10,6 +10,8 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import java.util.Random;
+
 public class MainActivity extends AppCompatActivity {
 
     @Override
@@ -25,7 +27,10 @@ public class MainActivity extends AppCompatActivity {
     }
     public void sortearNumero(View view){
         TextView texto = findViewById(R.id.textoResposta);
-        texto.setText("Numero 5");
+
+        int x = new Random().nextInt( 11);
+
+        texto.setText("Numero: " + x);
     }
 
 }
